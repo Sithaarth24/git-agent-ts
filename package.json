@@ -1,0 +1,17 @@
+{
+  "name": "gitagent",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/node": "^24.3.0"
+  },
+  "peerDependencies": {
+    "typescript": "^5.9.2"
+  },
+  "dependencies": {
+    "@xynehq/jaf": "^0.1.4",
+    "hono": "^4.9.4"
+  }
+}
